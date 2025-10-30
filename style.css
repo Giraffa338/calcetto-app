@@ -1,4 +1,4 @@
-/* CLASSE CRUCIALE PER NASCONDERE ELEMENTI: Deve avere priorità massima */
+/* CLASSE CRUCIALE PER NASCONDIERE ELEMENTI */
 .hidden {
     display: none !important;
 }
@@ -6,9 +6,9 @@
 /* Stile Generale e Responsive */
 body {
     font-family: Arial, sans-serif;
-    /* NUOVO SFONDO: Immagine di campo da calcetto più realistica */
-    background-image: url('https://www.sporteimpianti.it/wp-content/uploads/2020/02/Serenelli-intervista-copertina.jpg');
-    background-color: #338833; /* Fallback colore verde scuro */
+    /* SFONDO CAMPO CALCETTO */
+    background-image: url('https://www.top-formazione.it/wp-content/uploads/2019/07/campo_calcetto_regolamento_misure_costo.jpg');
+    background-color: #338833;
     background-size: cover; 
     background-position: center center;
     background-attachment: fixed;
@@ -157,9 +157,9 @@ button {
     margin-top: 10px;
 }
 
-/* CORREZIONE CRUCIALE: Effetto Slot Machine in Overlay */
+/* Effetto Slot Machine in Overlay */
 .slot-overlay {
-    position: fixed; /* DEVE ESSERE FISSO PER COPRIRE TUTTO */
+    position: fixed; 
     top: 0;
     left: 0;
     width: 100%;
@@ -169,7 +169,7 @@ button {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    z-index: 1000; /* CRUCIALE: Deve stare sopra ogni altro elemento */
+    z-index: 1000; 
     color: white;
     text-align: center;
     font-size: 1.2em;
