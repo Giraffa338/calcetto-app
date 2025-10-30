@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calcetto del Martedì</title>
+    
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icons/icon-192x192.png"> 
+    <meta name="theme-color" content="#218838"/>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Sorteggio Squadre 🏆</h1> 
+        <p class="subtitle">Calcetto del Martedì</p> 
+        <p class="instruction">Inserisci i 10 nomi di giocatori (uno per riga):</p>
+        
+        <div class="input-wrapper">
+            <div id="lineNumbers"></div> 
+            <textarea id="giocatoriInput" rows="10" placeholder="Mario Rossi
+Luigi Bianchi
+..."></textarea>
+        </div>
+        
+        <button id="generaSquadreBtn">Genera Squadre</button>
+
+        <div id="outputContainer" class="output-container hidden">
+            <div id="squadreOutput">
+                <h2>Squadra GIALLI 🟡</h2>
+                <ul id="squadraGialliList"></ul>
+
+                <h2>Squadra BLU 🔵</h2>
+                <ul id="squadraBluList"></ul>
+            </div>
+            
+            <button id="copiaSquadreBtn">Copia Squadre 📋</button>
+            <p id="copiaMessaggio" class="hidden">Squadre copiate!</p>
+        </div>
+    </div>
+
+    <div id="slotOverlay" class="slot-overlay hidden">
+        <div class="slot-machine-container">
+            <p>Sorteggio in corso...</p>
+            <div id="slotReels">
+            </div>
+        </div>
+    </div>
+
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/service-worker.js')
+                    .then(registration => {
+                        console.log('ServiceWorker registrato con successo: ', registration);
+                    })
+                    .catch(error => {
+                        console.log('Registrazione ServiceWorker fallita: ', error);
+                    });
+            });
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
